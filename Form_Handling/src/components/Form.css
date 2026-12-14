@@ -1,0 +1,51 @@
+/* Main container */
+.form-container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ce6f6f;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.form-container h1 {
+  text-align: center;
+  color: #ca1d1d;
+}
+
+/* Input fields */
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+/* Submit button */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #25eb8f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.form-container button:hover {
+  background-color: #a4cf68;
+}
+
+/* Result section */
+.result-container {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
