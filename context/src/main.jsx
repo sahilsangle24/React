@@ -1,10 +1,13 @@
-import { createRoot } from "react-dom/client";
-import "./index.css";
-import App from "./App.jsx";
-import MessageProvider from "./context/MessageProvider.jsx";
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import ThemeProvider from "./context/ThemeProvider";
+import MessageProvider from "./context/MessageProvider";
 
-createRoot(document.getElementById("root")).render(
-  <MessageProvider>
-    <App />
-  </MessageProvider>
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <ThemeProvider>
+    <MessageProvider>
+      <App />
+    </MessageProvider>
+  </ThemeProvider>,
 );

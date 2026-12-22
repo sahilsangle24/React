@@ -1,10 +1,15 @@
-import { createContext } from "react";
+import { createContext, useState } from "react";
 
 export let MessageContext = createContext();
 
-const MessageProvider =({children}) =>{
-    let message ="hello i am a context";
-    return <MessageContext.Provider value={{message}}>{children}</MessageContext.Provider>;
+const MessageProvider = ({ children }) => {
+  let [message, setMessage] = useState("Hello React");
+
+  return (
+    <MessageContext.Provider value={{ message, setMessage }}>
+      {children}
+    </MessageContext.Provider>
+  );
 };
 
 export default MessageProvider;
