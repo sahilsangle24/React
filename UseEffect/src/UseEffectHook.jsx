@@ -13,12 +13,12 @@ const UseEffectHook = () => {
     setProducts(responseData);
   };
 
-  // useEffect(() => {
-  //   console.log("hello");
-  //   return () => {
-  //     alert("I am a leaving");
-  //   };
-  // }, [value]);
+  useEffect(() => {
+    console.log("hello");
+    return () => {
+      alert("I am a leaving");
+    };
+  }, [value]);
 
   useEffect(() => {
     products();
